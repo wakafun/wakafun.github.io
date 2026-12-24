@@ -4,6 +4,31 @@
   
     
     <entry>
+      <title>机械原理011</title>
+      <link href="/2026/12/24/%E6%9C%BA%E6%A2%B0%E5%8E%9F%E7%90%86011/"/>
+      <url>/2026/12/24/%E6%9C%BA%E6%A2%B0%E5%8E%9F%E7%90%86011/</url>
+      
+        <content type="html"><![CDATA[<h2 id="凸轮机构基本参数设计"><a href="#凸轮机构基本参数设计" class="headerlink" title="凸轮机构基本参数设计"></a>凸轮机构基本参数设计</h2><p><strong>① 何谓凸轮机构的压力角？当凸轮廓线设计完成后，如何检查凸轮转角为φ时机构的压力角α？</strong></p><ul><li><strong>定义：</strong> 凸轮机构中，从动件上接触点所受正压力（法向力）方向与从动件该点绝对速度方向之间所夹的锐角，称为压力角α。</li><li><strong>检查方法：</strong><ol><li><strong>图解法（反转法）：</strong> 令凸轮转过φ角（或反转φ角），确定从动件位置及滚子中心（理论廓线接触点）；过该点作理论廓线（或实际廓线公法线）的法线，量取该法线方向与从动件运动速度方向之间的夹角即为α。</li><li><strong>解析法：</strong> 根据已知位移规律求得 (\frac{\mathrm{d}s}{\mathrm{d}\phi})，结合基圆半径 (r_0)、偏距 (e) 及位移 (s)，利用压力角公式（如直动从动件 (\tan\alpha&#x3D;\frac{|\mathrm{d}s&#x2F;\mathrm{d}\phi \mp e|}{s+\sqrt{r_0^2-e^2}})）计算；或求接触点法向量与速度向量的夹角。</li></ol></li></ul><p><strong>② 若发现压力角超过许用值，可采取什么措施减小推程压力角？</strong></p><ol><li><strong>增大凸轮基圆半径 (r_0)</strong>（最常用，可减小压力角但会增大机构尺寸）。</li><li><strong>采用偏置从动件</strong>，并选取正确的偏置方向，使推程压力角减小。</li><li><strong>增大推程运动角 (\Phi)</strong>（使推程变缓，减小最大速度）。</li><li><strong>修改从动件运动规律</strong>，选用最大速度&#x2F;加速度较小的规律（如正弦加速度、摆线运动等）。</li><li><strong>改变从动件形式</strong>，如改用平底从动件（压力角恒为0°）。</li></ol><p><strong>③ 何谓运动失真？应如何避免出现运动失真现象？</strong></p><ul><li><strong>定义：</strong> 设计滚子（或尖顶）从动件凸轮时，若理论廓线外凸部分的最小曲率半径 (\rho_{\min}) 小于或等于滚子半径 (r_r)，实际工作廓线会出现尖点、交叉或过切，导致从动件不能按预定运动规律运动，这种现象称为运动失真（过切&#x2F;干涉）。</li><li><strong>避免措施：</strong><ol><li>保证外凸理论廓线最小曲率半径 (\rho_{\min} &gt; r_r)，实际廓线曲率半径 (\rho_a&#x3D;\rho_{\min}-r_r&gt;0)（通常留有余量，取 (\ge 3\sim5\text{mm})）。</li><li>减小滚子半径 (r_r)（受结构强度限制）。</li><li>增大基圆半径 (r_0)，以增大廓线曲率半径。</li><li>修改从动件运动规律，减小加速度峰值，避免过小曲率半径。</li></ol></li></ul><p><strong>④ 在移动滚子从动件盘形凸轮机构的设计中，采用偏置从动件的主要目的是什么？偏置方向如何选取？</strong></p><ul><li><strong>主要目的：</strong> 在相同基圆半径下<strong>减小推程压力角</strong>，从而改善受力、减小机构尺寸；或满足特定结构空间布置。</li><li><strong>偏置方向选取：</strong> 应使<strong>推程压力角减小</strong>（回程压力角增大，但回程许用压力角较大故允许）。即选取“正偏置”，使偏距 (e) 在推程压力角公式中与 (\mathrm{d}s&#x2F;\mathrm{d}\phi) 项相减，使推程时接触点法线向从动件速度方向靠拢。</li></ul><p><strong>⑤ 在移动平底从动件盘形凸轮机构的设计中，采用偏置从动件的主要目的是什么？偏置方向如何选取？</strong></p><ul><li><strong>主要目的：</strong> 平底从动件压力角恒为0°，采用偏置的主要目的是<strong>减小凸轮基圆半径（减小机构尺寸）</strong>，或调整接触点位置以避免平底边缘接触&#x2F;满足结构布置。</li><li><strong>偏置方向选取：</strong> 应使偏距 (e) 抵消推程（及回程）最大速度项的影响，从而减小所需基圆半径；同时保证各位置接触点不超出平底工作宽度，避免产生过大的倾覆力矩和失真。</li></ul><p><strong>⑥ 在移动滚子从动件盘形凸轮机构中，若凸轮实际廓线保持不变，而增大或减小滚子半径，从动件运动规律是否发生变化？</strong></p><ul><li><strong>会发生变化。</strong></li><li>原因：从动件运动规律取决于滚子中心轨迹（即<strong>理论廓线</strong>）。实际廓线不变时，改变滚子半径 (r_r)，理论廓线（实际廓线沿法向等距偏置 (r_r) 所得）必然改变，滚子中心位置随之变化，因此从动件运动规律发生变化；且滚子半径过大还可能导致实际廓线失真&#x2F;干涉。</li></ul><p><img src="/pics/jxyl0111.png" alt="jxyl0111"></p><hr><p><a href="https://www.bilibili.com/video/BV1n441127Rx/?spm_id_from=333.788.videopod.episodes&p=38">凸轮机构基本参数设计-1</a></p><p><a href="https://www.bilibili.com/video/BV1n441127Rx/?spm_id_from=333.788.videopod.episodes&p=39">凸轮机构基本参数设计-2</a></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 机械工程 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 学习 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>机械原理010</title>
       <link href="/2026/12/14/%E6%9C%BA%E6%A2%B0%E5%8E%9F%E7%90%86010/"/>
       <url>/2026/12/14/%E6%9C%BA%E6%A2%B0%E5%8E%9F%E7%90%86010/</url>
